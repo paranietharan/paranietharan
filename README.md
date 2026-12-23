@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="PARANI — Exploring how technology works" src="https://github-metrics-theta.vercel.app/api/hero" width="100%" />
+  <img alt="Paranietharan Palasuntharam — Backend &amp; Cloud" src="https://github-metrics-theta.vercel.app/api/banner" width="100%" />
 </p>
 
 <p align="center">
