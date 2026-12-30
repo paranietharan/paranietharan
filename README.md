@@ -1,14 +1,34 @@
-# Paranietharan Palasuntharam
+<div align="center">
 
-Backend Software Engineer focused on **Go**, **Python**, **PostgreSQL**, distributed systems, and cloud infrastructure.
+<h1>Paranietharan Palasuntharam</h1>
 
-[Portfolio](https://paranietharan.com) · [LinkedIn](https://linkedin.com/in/paranietharan-palasuntharam) · [Email](mailto:paranietharan20@gmail.com)
+<p>
+  <strong>Backend Software Engineer</strong> · Go · Python · PostgreSQL · Distributed Systems · Cloud Infrastructure
+</p>
 
-Building resilient Go & Python microservices, event-driven pipelines (RabbitMQ, Redis Streams), and AWS EKS/Terraform infrastructure — featured systems are pinned below.
+<p>
+  Building resilient Go &amp; Python microservices, event-driven pipelines (RabbitMQ, Redis Streams), and AWS EKS/Terraform infrastructure.
+</p>
+
+<p>
+  <a href="https://paranietharan.com">
+    <img src="./assets/icons/website.svg" width="20" height="20" align="absmiddle" alt="Portfolio" />&nbsp;<strong>Portfolio</strong>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/paranietharan-palasuntharam">
+    <img src="./assets/icons/linkedin.svg" width="20" height="20" align="absmiddle" alt="LinkedIn" />&nbsp;<strong>LinkedIn</strong>
+  </a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
 
 ### Tech Stack
 
-**Languages**
+<sub><strong>LANGUAGES</strong></sub>
 
 <table>
   <tr>
@@ -21,7 +41,9 @@ Building resilient Go & Python microservices, event-driven pipelines (RabbitMQ, 
   </tr>
 </table>
 
-**Frameworks**
+<br />
+
+<sub><strong>FRAMEWORKS</strong></sub>
 
 <table>
   <tr>
@@ -35,7 +57,9 @@ Building resilient Go & Python microservices, event-driven pipelines (RabbitMQ, 
   </tr>
 </table>
 
-**Data**
+<br />
+
+<sub><strong>DATA</strong></sub>
 
 <table>
   <tr>
@@ -48,7 +72,9 @@ Building resilient Go & Python microservices, event-driven pipelines (RabbitMQ, 
   </tr>
 </table>
 
-**Cloud & DevOps**
+<br />
+
+<sub><strong>CLOUD &amp; DEVOPS</strong></sub>
 
 <table>
   <tr>
@@ -66,3 +92,9 @@ Building resilient Go & Python microservices, event-driven pipelines (RabbitMQ, 
     <td align="center" width="96"><img src="./assets/icons/git.svg" width="32" height="32" alt="Git" /><br /><sub>Git</sub></td>
   </tr>
 </table>
+
+<br />
+
+<sub>Featured backend systems are pinned below ↓</sub>
+
+</div>
